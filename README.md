@@ -40,6 +40,9 @@ The app features **Google OAuth authentication**, a clean modern UI, and a scala
 
 ---
 
+
+## 📂 Project Setup
+
 ### Prerequisites
 
 - Node.js (>= 20)
@@ -49,8 +52,6 @@ The app features **Google OAuth authentication**, a clean modern UI, and a scala
   - OAuth2 (Google) configured in Appwrite Console
 
 ---
-
-## 📂 Project Setup
 
 Clone the repo:
 
